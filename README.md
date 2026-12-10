@@ -1,4 +1,4 @@
-# Harbor — Enhanced Collaboration Workspace
+# Harbor - Enhanced Collaboration Workspace
 
 A full-stack MERN (MongoDB, Express.js, React.js, Node.js) team collaboration platform inspired by Slack, designed with a calmer interface and three focused workspace enhancements:
 
